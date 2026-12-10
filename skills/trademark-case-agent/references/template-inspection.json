@@ -1,0 +1,2584 @@
+[
+  {
+    "file": "商标不予注册复审申请书-模版.doc",
+    "inspection": "textutil转换副本，仅供定位；字体、表格、分页必须对照原DOC复核",
+    "paragraphs": [
+      {
+        "text": "商 标 不 予 注 册 复 审 申 请 书",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商 标 不 予 注 册 复 审 申 请 书",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"44\" /><ns0:sz-cs ns0:val=\"44\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "（正文样式）",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "（正文样式）",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"44\" /><ns0:sz-cs ns0:val=\"44\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"36\" /><ns0:sz-cs ns0:val=\"36\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "联系地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "联系地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "法定代表人或负责人姓名：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "法定代表人或负责人姓名：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "职务：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "职务：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "商标代理机构名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "商标代理机构名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "地址： ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "地址： ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "原异议人名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "原异议人名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "评审请求与法律依据：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "评审请求与法律依据：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "事实与理由：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "事实与理由：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "附件： ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "附件： ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人章戳（签字）                                        商标代理机构章戳",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人章戳（签字）                                        商标代理机构章戳",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                                                                            代理人签字：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "                                                                            代理人签字：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                 年   月   日                                                        年   月   日",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "                 年   月   日                                                        年   月   日",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "★本申请书副本    份",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "★本申请书副本 ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "   ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:u ns0:val=\"single\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "份",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "说明：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "说明：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "此书式是供申请人依照《商标法》第三十五条第三款规定向国家知识产权局提出商标不予注册复审申请时使用的申请书样式。申请人只需按此申请文书样式要求书写申请书，不受此文书样式篇幅限制。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "此书式是供申请人依照《商标法》第三十五条第三款规定向国家知识产权局提出商标不予注册复审申请时使用的申请书样式。申请人只需按此申请文书样式要求书写申请书，不受此文书样式篇幅限制。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人按此文书样式提交纸质的商标不予注册复审申请书，应打字或者印刷。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人按此文书样式提交纸质的商标不予注册复审申请书，应打字或者印刷。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人所提出的“评审请求与法律依据”，应写明具体请求和所依据的《商标法》及其《实施条例》的具体条款。申请人对部分商品或服务提出复审申请的，须在“评审请求”中写明。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人所提出的“评审请求与法律依据”，应写明具体请求和所依据的《商标法》及其《实施条例》的具体条款。申请人对部分商品或服务提出复审申请的，须在“评审请求”中写明。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人在阐述“事实与理由”时，应写明有关事实所依据的证据，并应另外提供证据目录清单，写明证据的名称、来源和待证明的具体事实。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人在阐述“事实与理由”时，应写明有关事实所依据的证据，并应另外提供证据目录清单，写明证据的名称、来源和待证明的具体事实。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人为法人或其他组织的，需写明法定代表人或负责人姓名、职务。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人为法人或其他组织的，需写明法定代表人或负责人姓名、职务。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人是自然人的，应当在申请书签字；申请人是法人或者其他组织的，应当在申请书加盖公章。申请人委托商标代理机构的，商标代理机构应当在申请书加盖公章。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人是自然人的，应当在申请书签字；申请人是法人或者其他组织的，应当在申请书加盖公章。申请人委托商标代理机构的，商标代理机构应当在申请书加盖公章。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "商标异议申请书-模版.docx",
+    "inspection": "原始DOCX",
+    "paragraphs": [
+      {
+        "text": "商标异议申请书",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:rightChars=\"-540\" ns0:right=\"-1134\" ns0:firstLineChars=\"501\" ns0:firstLine=\"2614\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:b /><ns0:spacing ns0:val=\"40\" /><ns0:sz ns0:val=\"44\" /><ns0:szCs ns0:val=\"21\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商标异议申请书",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:spacing ns0:val=\"40\" /><ns0:sz ns0:val=\"44\" /><ns0:szCs ns0:val=\"21\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "被异议商标：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"479\" ns0:firstLineChars=\"500\" ns0:firstLine=\"1200\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "被异议商标：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "被异议类别：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"500\" ns0:firstLine=\"1200\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "被异议类别：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "商标注册号：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"600\" ns0:firstLineChars=\"500\" ns0:firstLine=\"1200\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商标注册号：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "初步审定公告期：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"300\" ns0:firstLine=\"720\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "初步审定公告期：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "被异议人名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"400\" ns0:firstLine=\"960\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "被异议人名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "被异议人地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"400\" ns0:firstLine=\"960\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "被异议人地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "被异议人代理机构名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "被异议人代理机构名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "异议人名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:tabs><ns0:tab ns0:val=\"left\" ns0:pos=\"2552\" /></ns0:tabs><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"500\" ns0:firstLine=\"1200\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "异议人名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "统一社会信用代码：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "统一社会信用代码：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "异议人地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"500\" ns0:firstLine=\"1200\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "异议人地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "  邮政编码：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"500\" ns0:firstLine=\"1200\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "  ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "邮政编码：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "国内异议人联系地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"100\" ns0:firstLine=\"240\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "国内异议人联系地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "邮政编码：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"600\" ns0:firstLine=\"1440\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "邮政编码：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "国内异议人电子邮箱：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"100\" ns0:firstLine=\"240\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "国内异议人电子邮箱：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "联系人：                    电话：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"700\" ns0:firstLine=\"1680\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "联系人：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "                    ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "电话：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "是否提交补充材料：  是□              否□",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "是否提交补充材料：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "  ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "是□",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "              ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "否□",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "异议人代理机构名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"100\" ns0:firstLine=\"240\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "异议人代理机构名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "异议请求和事实依据：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:afterLines=\"50\" /><ns0:ind ns0:right=\"480\" ns0:firstLineChars=\"100\" ns0:firstLine=\"240\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "异议请求和事实依据：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "【承诺】异议人和代理人、代理机构知晓在办理商标异议申请时，提交虚假材料或隐瞒重要事实等行为属于失信行为；承诺遵循诚实信用原则，所申报的事项和所提供的材料真实、准确、完整；知晓承诺不实或未履行承诺，将承担信用管理失信惩戒等不利后果。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:snapToGrid ns0:val=\"0\" /><ns0:ind ns0:leftChars=\"200\" ns0:left=\"420\" ns0:rightChars=\"200\" ns0:right=\"420\" ns0:firstLineChars=\"200\" ns0:firstLine=\"482\" /><ns0:rPr><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "【承诺】",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:b /><ns0:bCs /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "异议",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "人和代理人、代理机构知晓",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "在办理商标异议申请时，",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "提交虚假材料或隐瞒重要事实等行为属于失信行为；承诺遵循诚实信用原则，所申报的事项和所提供的材料真实、准确、完整；知晓承诺不实或未履行承诺，将承担信用管理失信惩戒",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "等不利",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "后果。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "   异议人章戳（签字）：                       代理机构章戳：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"420\" ns0:lineRule=\"exact\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"Calibri\" ns0:hAnsi=\"Calibri\" ns0:cs=\"Arial\" /><ns0:sz ns0:val=\"28\" /><ns0:szCs ns0:val=\"28\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "   ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "异议人章戳（签字）：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "                       ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "代理机构章戳：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                                               代理人签字：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"420\" ns0:lineRule=\"exact\" /><ns0:ind ns0:rightChars=\"-473\" ns0:right=\"-993\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "                                               ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "代理人签字：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "注：请 按 说 明 填 写",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"left\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "注：请",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": " ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "按",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": " ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "说",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": " ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "明",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": " ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "填",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": " ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "写",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "填写说明",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:rightChars=\"-473\" ns0:right=\"-993\" ns0:firstLineChars=\"1666\" ns0:firstLine=\"4014\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:b /><ns0:sz ns0:val=\"32\" /><ns0:szCs ns0:val=\"32\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"楷体_GB2312\" ns0:eastAsia=\"楷体_GB2312\" /><ns0:b /><ns0:sz ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "填写说明",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:spacing ns0:val=\"20\" /><ns0:sz ns0:val=\"32\" /><ns0:szCs ns0:val=\"32\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "1.办理异议申请，适用本书式。申请书应当打字或者印刷。异议人应当按照规定并使用国家公布的中文简化汉字填写，不得修改格式。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"252\" ns0:lineRule=\"auto\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "1.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "办理异议申请，适用本书式。申请书应当打字或者印刷。异议人应当按照规定并使用国家公布的中文简化汉字填写，不得修改格式。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "2.“被异议类别”栏：异议人在此栏填写被异议商标的一个或多个类别。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "2.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“被异议类别”栏：异议人在此栏填写被异议商标的一个或多个类别。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "3.“被异议人名称”“被异议人地址”“被异议人代理机构名称”栏：应与被异议商标的初步审定公告中的内容一致。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "3.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“被异议人名称”“被异议人地址”“被异议人代理机构名称”栏：应与被异议商标的初步审定公告中的内容一致。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "4.“异议人名称”栏：异议人应当填写身份证明文件上的名称。异议人是自然人的，应当在姓名后注明证明文件号码。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "4.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "异议",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "人名称”栏：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "异议",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "人应当填写身份证明文件上的名称。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "异议",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "人是自然人的，应当在姓名后注明证明文件号码。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "5.“统一社会信用代码”栏：此栏供国内异议人填写其证明文件上标注的统一社会信用代码。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "5.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“统一社会信用代码”栏：此栏供国内异议人填写其证明文件上标注的统一社会信用代码。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "6.“异议人地址”“邮政编码”栏：异议人应当按照身份证明文件中的地址填写；身份证明文件中的地址未冠有省、市、县等行政区划的，异议人应当增加相应行政区划名称。符合自行办理商标申请事宜条件的外国异议人详细填写其在中国的地址。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"252\" ns0:lineRule=\"auto\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "6.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "异议人地址”“邮政编码”栏：异议人应当按照身份证明文件中的地址填写；身份证明文件中的地址未冠有省、市、县等行政区划的，异议人应当增加相应行政区划名称。符合自行办理商标申请事宜条件的外国异议人详细填写其在中国的地址。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "7. “国内异议人联系地址”“邮政编码”栏：自行办理的国内异议人在此栏填写联系地址，国家知识产权局关于本申请的各种文件将送达至该地址。异议人未填写联系地址的，文件送达至异议人地址栏填写的地址。国家知识产权局文件无法送达的，通过公告方式送达。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"252\" ns0:lineRule=\"auto\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "7. ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“国内异议人联系地址”“邮政编码”栏：自行办理的国内异议人在此栏填写联系地址，国家知识产权局关于本申请的各种文件将送达至该地址。异议人未填写联系地址的，文件送达至异议人地址栏填写的地址。国家知识产权局文件无法送达的，通过公告方式送达。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "8.“国内异议人电子邮箱”“联系人”“电话”栏：国内异议人填写此栏。符合自行办理商标申请事宜条件的外国异议人填写其在中国的联系方式。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"252\" ns0:lineRule=\"auto\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "8.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“国内异议人电子邮箱”“联系人”“电话”栏：国内异议人填写此栏。符合自行办理商标申请事宜条件的外国异议人填写其在中国的联系方式。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "9.“是否提交补充材料”：异议人需要补充证据材料的，应当在异议申请书中勾选，并应自提交异议申请之日起3个月内提交。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"252\" ns0:lineRule=\"auto\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "9.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“是否提交补充材料”：异议人需要补充证据材料的，应当在异议申请书中勾选，并应自提交异议申请之日起",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "3",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "个月内提交。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "10.“异议人代理机构名称”栏：异议人委托已备案的商标代理机构代为办理异议申请事宜的，此栏填写商标代理机构名称。异议人自行办理的，不填写此栏。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"252\" ns0:lineRule=\"auto\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "10.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“异议人代理机构名称”栏：异议人委托已备案的商标代理机构代为办理异议申请事宜的，此栏填写商标代理机构名称。异议人自行办理的，不填写此栏。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "11.“异议请求和事实依据” 栏：异议人应符合商标法规定的主体资格，提出异议申请时应有明确的异议理由、事实和法律依据。此栏内容较多的，可以另附“异议理由书”。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "11.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“异议请求和事实依据”",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": " ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "栏：异议人应符合商标法规定的主体资格，提出异议申请时应有明确的异议理由、事实和法律依据。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "此栏内容较多的，可以另附“异议理由书”。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "12.“承诺”栏：异议人及其委托的商标代理机构、代理人在提交申请前，应仔细阅读申请人承诺内容，并遵守承诺。一旦提交申请，即视为异议人和代理人、代理机构接受承诺内容。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"288\" ns0:lineRule=\"auto\" /><ns0:ind ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "1",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "2",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": ".",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“承诺”栏：异议人及其委托",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "的",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "商标代理机构、代理人在提交申请前，应仔细阅读申请人承诺内容，并遵守承诺。一旦提交申请，即视为异议人和代理人、代理机构接受承诺内容。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "13.“异议人章戳”栏：异议人为法人或其他组织的，应加盖公章。异议人为自然人的，应当由本人签字。所盖章戳或者签字应当完整、清晰。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"252\" ns0:lineRule=\"auto\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "13",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": ".",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“异议人章戳”栏：异议人为法人或其他组织的，应加盖公章。异议人为自然人的，应当由本人签字。所盖章戳或者签字应当完整、清晰。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "14.“代理机构章戳”“代理人签字”栏：代为办理异议申请事宜的商标代理机构应在此栏加盖公章，并由代理人签字。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:line=\"252\" ns0:lineRule=\"auto\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"200\" ns0:firstLine=\"480\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "14",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": ".",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "“代理机构章戳”“代理人签字”栏：代为办理异议申请事宜的商标代理机构应在此栏加盖公章，并由代理人签字。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "办理须知",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" /><ns0:jc ns0:val=\"center\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:b /><ns0:sz ns0:val=\"32\" /><ns0:szCs ns0:val=\"32\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "办理须知",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:b /><ns0:sz ns0:val=\"32\" /><ns0:szCs ns0:val=\"32\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "1.异议申请应当在商标法规定的异议期内提出，一份异议申请只能对一个初步审定的商标提出异议。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"177\" ns0:firstLine=\"425\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "1.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "异议申请应当在商标法规定的异议期内提出，一份异议申请只能对一个初步审定的商标提出异议。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "2.商标异议申请材料包括：①商标异议申请书；②异议人的身份证明文件复印件；③明确的异议理由、事实和法律依据，并附相关证据材料；④以违反《商标法》第十三条第二款和第三款、第十五条、第十六条第一款、第三十条、第三十一条、第三十二条规定为由提出异议的，异议人应提交作为在先权利人或者利害关系人的主体资格证明文件。由商标代理机构代理提出异议申请的，还应提交异议人签字或加盖章戳的代理委托书，代理委托书应载明代理人代理权限、代理事项及授权日期，代理机构不能在同一商标异议案件中同时代理异议双方当事人。商标异议申请材料应提交一式两份并标明正、副本，编排证据目录及页码。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:rightChars=\"-67\" ns0:right=\"-141\" ns0:firstLineChars=\"177\" ns0:firstLine=\"425\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "2.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "商标异议申请材料包括：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "①",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "商标异议申请书；",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "②",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "异议人的身份证明文件复印件；③明确的异议理由、事实和法律依据，并附相关证据材料；",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "④",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "以违反《商标法》第十三条第二款和第三款、第十五条、第十六条第一款、第三十条、第三十一条、第三十二条规定为由提出异议的，异议人应提交作为在先权利人或者利害关系人的主体资格证明文件。由商标代理机构代理提出异议申请的，还应提交异议人签字或",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "加盖章戳的代理委托书，代理委托书应载明代理人代理权限、代理事项及授权日期，代理机构不能在同一商标异议案件中同时代理异议双方当事人。商标异议申请材料应提交一式两份并标明正、副本，编排证据目录及页码。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "3.商标异议费用按所提异议商标的类别收取，每个类别500元人民币。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:firstLineChars=\"177\" ns0:firstLine=\"425\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "3.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "商标异议费用按所提异议商标的类别收取，每个类别",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "500",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "元人民币。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "4.申请及缴费事宜并请详细阅读中国商标网（http://sbj.cnipa.gov.cn/）相关栏目。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:pStyle ns0:val=\"a5\" /><ns0:ind ns0:firstLineChars=\"177\" ns0:firstLine=\"425\" /><ns0:rPr><ns0:rFonts ns0:ascii=\"宋体\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr></ns0:pPr>",
+        "runs": [
+          {
+            "text": "4.",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "申请及缴费事宜并请详细阅读",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"宋体\" ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "中国商标网（",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "http://sbj.cnipa.gov.cn/",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "）",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "相关栏目",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          },
+          {
+            "text": "。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:hint=\"eastAsia\" /><ns0:sz ns0:val=\"24\" /><ns0:szCs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "商标评审案件申请材料目录（参考样式）.doc",
+    "inspection": "textutil转换副本，仅供定位；字体、表格、分页必须对照原DOC复核",
+    "paragraphs": [
+      {
+        "text": "商标评审案件申请材料目录（参考样式）",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商标评审案件申请材料目录（参考样式）",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:b /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "商标：                类别：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商标：                类别：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请号/注册号：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "申请号/注册号：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "序号",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "序号",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "材 料 名 称",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "材 料 名 称",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "件数",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "件数",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "页码",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "页码",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "备注",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "备注",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人章戳（签字）                    商标代理机构章戳",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /><ns0:ind ns0:first-line=\"280\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "申请人章戳（签字）                    商标代理机构章戳",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                                        代理人签字：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "                                        代理人签字：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "       年   月   日                          年   月   日",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "       年   月   日                          年   月   日",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "注：使用本申请材料目录时应认真阅读说明",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "注：使用本申请材料目录时应认真阅读说明",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "说   明",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "说   明",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "1、此目录仅为参考样式，申请人可以复印，或者参照本样式另行制作。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"540\" ns0:first-line=\"-540\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "1、此目录仅为参考样式，申请人可以复印，或者参照本样式另行制作。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "2、申请人应当依照《商标评审规则》的有关规定和要求，认真填写本目录。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"540\" ns0:first-line=\"-540\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "2、申请人应当依照《商标评审规则》的有关规定和要求，认真填写本目录。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "3、申请材料包括商标评审申请书（首页）、商标评审理由书、申请人主体资格证明、商标评审代理委托书、国家知识产权局决定书、通知书及其附件、国家知识产权局决定书、通知书送达证据、证据目录、证据材料等。申请人可根据实际情况填写相应内容。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"360\" ns0:first-line=\"-360\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "3、申请材料包括商标评审申请书（首页）、商标评审理由书、申请人主体资格证明、商标评审代理委托书、国家知识产权局决定书、通知书及其附件、国家知识产权局决定书、通知书送达证据、证据目录、证据材料等。申请人可根据实际情况填写相应内容。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "4、申请材料中的国家知识产权局决定书、通知书送达证据，包括国家知识产权局决定书、通知书送达信封（原件）或者送达公告等。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"540\" ns0:first-line=\"-540\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "4、申请材料中的国家知识产权局决定书、通知书送达证据，包括国家知识产权局决定书、通知书送达信封（原件）或者送达公告等。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "5、商标评审申请材料含有证据材料的，需另附证据目录。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "5、商标评审申请材料含有证据材料的，需另附证据目录。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "6、申请人向国家知识产权局提交的评审申请材料以及按照对方当事人提交的相应份数的副本，均应附有目录清单。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"540\" ns0:first-line=\"-540\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "6、申请人向国家知识产权局提交的评审申请材料以及按照对方当事人提交的相应份数的副本，均应附有目录清单。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "7、申请人须在材料目录上签字盖章，并注明日期。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"540\" ns0:first-line=\"-540\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "7、申请人须在材料目录上签字盖章，并注明日期。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "8、材料目录中标注的页码应与材料实际页码一致。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"540\" ns0:first-line=\"-540\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "8、材料目录中标注的页码应与材料实际页码一致。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "9、申请材料较多书写不下的，可续页填写，并标明页码。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "9、申请材料较多书写不下的，可续页填写，并标明页码。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "10、申请人按此文书样式提交纸质的商标评审申请材料目录，应打字或者印刷。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "10、申请人按此文书样式提交纸质的商标评审申请材料目录，应打字或者印刷。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "商标评审案件答辩材料目录-模版.doc",
+    "inspection": "textutil转换副本，仅供定位；字体、表格、分页必须对照原DOC复核",
+    "paragraphs": [
+      {
+        "text": "商标评审案件答辩材料目录（参考样式）",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商标评审案件答辩材料目录（参考样式）",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "商标：                类别：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商标：                类别：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请号/注册号：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "申请号/注册号：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "序号材 料 名 称件数页码备注                                        ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "序号材 料 名 称件数页码备注",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "     ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "     ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "     ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "     ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "     ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "     ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "     ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "     ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "答辩人章戳（签字）                    商标代理机构章戳",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /><ns0:ind ns0:first-line=\"280\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "答辩人章戳（签字）                    商标代理机构章戳",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                                        代理人签字：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "                                        代理人签字：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "       年   月   日                          年   月   日",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "       年   月   日                          年   月   日",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "注：使用本答辩材料目录时应认真阅读说明。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "注：使用本答辩材料目录时应认真阅读说明。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "说　  明",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "说　  明",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "1、此目录仅为参考样式，答辩人可以复印，或者参照本样式另行制作。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "1、此目录仅为参考样式，答辩人可以复印，或者参照本样式另行制作。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "2、答辩人应当依照《商标评审规则》的有关规定和要求，认真填写本目录。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "2、答辩人应当依照《商标评审规则》的有关规定和要求，认真填写本目录。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "3、答辩材料包括答辩通知书、答辩理由书、答辩人主体资格证明、商标评审代理委托书、答辩通知书送达证据、证据目录、证据材料等。答辩人可根据实际情况填写相应内容。答辩人需要在答辩后补充证据材料的，应在答辩理由的显著位置注明，并自首次提交答辩书之日起三个月内提交，否则视为放弃补充有关材料。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "3、答辩材料包括答辩通知书、答辩理由书、答辩人主体资格证明、商标评审代理委托书、答辩通知书送达证据、证据目录、证据材料等。答辩人可根据实际情况填写相应内容。答辩人需要在答辩后补充证据材料的，应在答辩理由的显著位置注明，并自首次提交答辩书之日起三个月内提交，否则视为放弃补充有关材料。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "4、答辩材料中的答辩通知书送达证据，包括答辩通知书送达信封（原件）或者送达公告等。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "4、答辩材料中的答辩通知书送达证据，包括答辩通知书送达信封（原件）或者送达公告等。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "5、答辩材料含有证据材料的，需另附证据目录。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "5、答辩材料含有证据材料的，需另附证据目录。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "6、答辩人向国家知识产权局提交的评审案件答辩材料以及按照对方当事人提交的相应份数的副本，均应附有目录清单。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "6、答辩人向国家知识产权局提交的评审案件答辩材料以及按照对方当事人提交的相应份数的副本，均应附有目录清单。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "7、答辩人须在答辩材料目录上签字盖章，并注明日期。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"540\" ns0:first-line=\"-540\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "7、答辩人须在答辩材料目录上签字盖章，并注明日期。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "8、答辩材料目录中标注的页码应与材料实际页码一致。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:left=\"540\" ns0:first-line=\"-540\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "8、答辩材料目录中标注的页码应与材料实际页码一致。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "9、答辩材料较多书写不下的，可续页填写，并标明页码。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "9、答辩材料较多书写不下的，可续页填写，并标明页码。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "10、申请人按此文书样式提交纸质的商标评审案件答辩材料目录，应打字或者印刷。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "10、申请人按此文书样式提交纸质的商标评审案件答辩材料目录，应打字或者印刷。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "商标评审案件证据目录-模版.doc",
+    "inspection": "textutil转换副本，仅供定位；字体、表格、分页必须对照原DOC复核",
+    "paragraphs": [
+      {
+        "text": "商标评审案件证据目录（参考样式）",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商标评审案件证据目录（参考样式）",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "商标：                               类别：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "商标：                               类别：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请号/注册号：　　　　",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "申请号/注册号：　　　　",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "序号",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "序号",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "证据名称",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "证据名称",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "证据来源",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "证据来源",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "待证事实",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "待证事实",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "件数",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "件数",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "页码",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "页码",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "备注",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "备注",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "当事人章戳（签字）                    商标代理机构章戳",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /><ns0:ind ns0:first-line=\"280\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "当事人章戳（签字）                    商标代理机构章戳",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                                        代理人签字：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "                                        代理人签字：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "       年   月   日                          年   月   日",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "       年   月   日                          年   月   日",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": " 注：使用本证据目录时应认真阅读说明。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": " ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          },
+          {
+            "text": "注：使用本证据目录时应认真阅读说明。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "说 明",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "说 明",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "1、此目录仅为参考样式，当事人可以复印，或者参照本样式另行制作。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "1、此目录仅为参考样式，当事人可以复印，或者参照本样式另行制作。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "2、当事人应当依照《商标评审规则》的有关规定和要求，认真填写本目录。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "2、当事人应当依照《商标评审规则》的有关规定和要求，认真填写本目录。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "3、“证据来源”栏目填写该证据的出处；“待证事实”栏目中填写该证据所要证明的与案件相关的事实。证据须按照证据目录顺序提交，“页码”应与证据材料实际页码一致。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "3、“证据来源”栏目填写该证据的出处；“待证事实”栏目中填写该证据所要证明的与案件相关的事实。证据须按照证据目录顺序提交，“页码”应与证据材料实际页码一致。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "4、当事人需要保留证据原件的，须在“备注”栏中声明，并提供经国家知识产权局核对无误的复印件。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "4、当事人需要保留证据原件的，须在“备注”栏中声明，并提供经国家知识产权局核对无误的复印件。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "5、证据目录的正、副本应当一致，证据材料的正、副本如不一致，应在正、副本中的证据目录中逐一备注写明，并在申请书（首页）、答辩书的第一页或补充材料的第一页明确标注“正、副本是否一致”。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "5、证据目录的正、副本应当一致，证据材料的正、副本如不一致，应在正、副本中的证据目录中逐一备注写明，并在申请书（首页）、答辩书的第一页或补充材料的第一页明确标注“正、副本是否一致”。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "6、当事人提交书证、物证，如果书证的原件并非A4纸张大小的，应复印或打印在A4纸上提交；物证为立体形状或尺寸较大、不能平面放置在A4纸张大小的塑料袋中提交的，可以提交能够证明该物证的照片、录像等其他证据，并在“备注”栏中注明“原件备查”。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "6、当事人提交书证、物证，如果书证的原件并非A4纸张大小的，应复印或打印在A4纸上提交；物证为立体形状或尺寸较大、不能平面放置在A4纸张大小的塑料袋中提交的，可以提交能够证明该物证的照片、录像等其他证据，并在“备注”栏中注明“原件备查”。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "7、当事人须在证据目录上签字盖章，并注明日期。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "7、当事人须在证据目录上签字盖章，并注明日期。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "8、当事人应当提交与申请书（答辩书）相同份数的证据材料。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "8、当事人应当提交与申请书（答辩书）相同份数的证据材料。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "9、证据较多书写不下的，可续页填写，并标明页码。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:spacing ns0:before=\"100\" ns0:after=\"100\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "9、证据较多书写不下的，可续页填写，并标明页码。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "10、当事人按此文书样式提交纸质的证据目录，应打字或者印刷。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"both\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "10、当事人按此文书样式提交纸质的证据目录，应打字或者印刷。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /></ns0:rPr>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "撤销注册商标复审申请书-模版.doc",
+    "inspection": "textutil转换副本，仅供定位；字体、表格、分页必须对照原DOC复核",
+    "paragraphs": [
+      {
+        "text": "撤 销 注 册 商 标 复 审 申 请 书",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "撤 销 注 册 商 标 复 审 申 请 书",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"44\" /><ns0:sz-cs ns0:val=\"44\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "（正文样式）",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "（正文样式）",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"44\" /><ns0:sz-cs ns0:val=\"44\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"36\" /><ns0:sz-cs ns0:val=\"36\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人名称： ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人名称： ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "联系地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "联系地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "法定代表人或负责人姓名： ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "法定代表人或负责人姓名： ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "职务：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "职务：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "商标代理机构名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "商标代理机构名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "地址：      ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "地址：      ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "评审请求与法律依据：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "评审请求与法律依据：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "事实与理由：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "事实与理由：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "附件：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "附件：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人章戳（签字）                                       商标代理机构章戳",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人章戳（签字）                                       商标代理机构章戳",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                                                                           代理人签字：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "                                                                           代理人签字：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "年   月   日                                                        年   月   日",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:first-line=\"1120\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "年   月   日                                                        年   月   日",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "说明：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "说明：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "此书式是供申请人依照《商标法》第五十四条规定向国家知识产权局提出撤销注册商标复审申请时使用的申请书样式。申请人只需按此申请文书样式要求书写申请书，不受此文书样式篇幅限制。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "此书式是供申请人依照《商标法》第五十四条规定向国家知识产权局提出撤销注册商标复审申请时使用的申请书样式。申请人只需按此申请文书样式要求书写申请书，不受此文书样式篇幅限制。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人按此文书样式提交的撤销注册商标复审申请书，应打字或者印刷。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人按此文书样式提交的撤销注册商标复审申请书，应打字或者印刷。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人所提出的“评审请求与法律依据”，应写明具体请求和所依据的《商标法》及其《实施条例》的具体条款。申请人对部分商品或服务提出复审申请的，须在“评审请求”中写明。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人所提出的“评审请求与法律依据”，应写明具体请求和所依据的《商标法》及其《实施条例》的具体条款。申请人对部分商品或服务提出复审申请的，须在“评审请求”中写明。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人在阐述“事实与理由”时，应写明有关事实所依据的证据，并应另外提供证据目录清单，写明证据的名称、来源和待证明的具体事实。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人在阐述“事实与理由”时，应写明有关事实所依据的证据，并应另外提供证据目录清单，写明证据的名称、来源和待证明的具体事实。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人为法人或其他组织的，需写明法定代表人或负责人姓名、职务。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人为法人或其他组织的，需写明法定代表人或负责人姓名、职务。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人是自然人的，应当在申请书签字；申请人是法人或者其他组织的，应当在申请书加盖公章。申请人委托商标代理机构的，商标代理机构应当在申请书加盖公章。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人是自然人的，应当在申请书签字；申请人是法人或者其他组织的，应当在申请书加盖公章。申请人委托商标代理机构的，商标代理机构应当在申请书加盖公章。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "注册商标无效宣告申请书-模版.doc",
+    "inspection": "textutil转换副本，仅供定位；字体、表格、分页必须对照原DOC复核",
+    "paragraphs": [
+      {
+        "text": "注 册 商 标 无 效 宣 告 申 请 书",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "注 册 商 标 无 效 宣 告 申 请 书",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"44\" /><ns0:sz-cs ns0:val=\"44\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "（正文样式）",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "（正文样式）",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"44\" /><ns0:sz-cs ns0:val=\"44\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"36\" /><ns0:sz-cs ns0:val=\"36\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "联系地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "联系地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "法定代表人或负责人姓名：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "法定代表人或负责人姓名：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "职务：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "职务：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "商标代理机构名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "商标代理机构名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "被申请人名称： ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "被申请人名称： ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "地址：  ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "地址：  ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "评审请求与法律依据：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "评审请求与法律依据：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "事实与理由：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "事实与理由：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "附件： ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "附件： ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人章戳（签字）                                       商标代理机构章戳",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人章戳（签字）                                       商标代理机构章戳",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                                                                           代理人签字：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "                                                                           代理人签字：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "年   月   日                                                       年   月   日",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:ind ns0:first-line=\"1120\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "年   月   日                                                       年   月   日",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "★本申请书副本    份",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "★本申请书副本 ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "   ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:u ns0:val=\"single\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "份",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "说明：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "说明：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "此书式是供申请人依照《商标法》四十四条第一款、四十五条第一款对已注册商标提出的无效宣告申请时使用的文书样式。申请人只需按本申请文书样式要求书写申请书，不受此文书样式篇幅限制。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "此书式是供申请人依照《商标法》四十四条第一款、",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "四十五条第一款对已注册商标提出的无效宣告申请",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "时使用的文书样式。申请人只需按本申请文书样式要求书写申请书，不受此文书样式篇幅限制。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人按此文书样式提交纸质的注册商标无效宣告申请书，应打字或者印刷。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人按此文书样式提交纸质的注册商标无效宣告申请书，应打字或者印刷。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人所提出的“评审请求与法律依据”，应写明具体请求和所依据的《商标法》及其《实施条例》的具体条款。申请人对部分商品或服务提出复审申请的，须在“评审请求”中写明。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人所提出的“评审请求与法律依据”，应写明具体请求和所依据的《商标法》及其《实施条例》的具体条款。申请人对部分商品或服务提出复审申请的，须在“评审请求”中写明。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人在阐述“事实与理由”时，应写明有关事实所依据的证据，并应另外提供证据目录清单，写明证据的名称、来源和待证明的具体事实。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人在阐述“事实与理由”时，应写明有关事实所依据的证据，并应另外提供证据目录清单，写明证据的名称、来源和待证明的具体事实。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人依照《商标法》第三十条、第三十一条规定提出注册商标无效宣告申请时，应在“事实与理由”中写明所引证的注册商标、类别、注册号及指定使用商品或服务等内容。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人依照《商标法》",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "第",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "三十条、第三十一条规定提出注册商标无效宣告申请",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times\" ns0:hAnsi=\"Times\" ns0:cs=\"Times\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "时，应在“事实与理由”中写明所引证的注册商标、类别、注册号及指定使用商品或服务等内容。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人为法人或其他组织的，需写明法定代表人或负责人姓名、职务。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人为法人或其他组织的，需写明法定代表人或负责人姓名、职务。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人是自然人的，应当在申请书签字；申请人是法人或者其他组织的，应当在申请书加盖公章。申请人委托商标代理机构的，商标代理机构应当在申请书加盖公章。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人是自然人的，应当在申请书签字；申请人是法人或者其他组织的，应当在申请书加盖公章。申请人委托商标代理机构的，商标代理机构应当在申请书加盖公章。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "驳回复审申请书-模版.doc",
+    "inspection": "textutil转换副本，仅供定位；字体、表格、分页必须对照原DOC复核",
+    "paragraphs": [
+      {
+        "text": "驳 回 商 标 注 册 申 请 复 审 申 请 书",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "驳 回 商 标 注 册 申 请 复 审 申 请 书",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"44\" /><ns0:sz-cs ns0:val=\"44\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "（正文样式）",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:jc ns0:val=\"center\" /></ns0:pPr>",
+        "runs": [
+          {
+            "text": "（正文样式）",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"44\" /><ns0:sz-cs ns0:val=\"44\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"36\" /><ns0:sz-cs ns0:val=\"36\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          },
+          {
+            "text": "",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "联系地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "联系地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "法定代表人或负责人姓名：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "法定代表人或负责人姓名：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "职务：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "职务：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "商标代理机构名称：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "商标代理机构名称：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "地址：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "地址：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "评审请求与法律依据：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "评审请求与法律依据：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "事实与理由:",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "事实与理由:",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "附件： ",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "附件： ",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人章戳（签字）                                           商标代理机构章戳",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人章戳（签字）                                           商标代理机构章戳",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                                                                               代理人签字：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "                                                                               代理人签字：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "                年   月   日                                                           年   月   日",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "                年   月   日                                                           年   月   日",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"28\" /><ns0:sz-cs ns0:val=\"28\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "说明：",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "说明：",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:b /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "此书式是供申请人依照《商标法》第三十四条规定向国家知识产权局提出驳回商标注册申请复审申请时使用的申请书样式。申请人只需按此申请文书样式要求书写申请书，不受此文书样式篇幅限制。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "此书式是供申请人依照《商标法》第三十四条规定向国家知识产权局提出驳回商标注册申请复审申请时使用的申请书样式。申请人只需按此申请文书样式要求书写申请书，不受此文书样式篇幅限制。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人按此文书样式提交纸质的驳回商标注册申请复审申请书，应打字或者印刷。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人按此文书样式提交纸质的驳回商标注册申请复审申请书，应打字或者印刷。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人所提出的“评审请求与法律依据”，应写明具体请求和所依据的《商标法》及其《实施条例》的具体条款。申请人对部分商品或服务提出复审申请的，须在“评审请求”中写明。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人所提出的“评审请求与法律依据”，应写明具体请求和所依据的《商标法》及其《实施条例》的具体条款。申请人对部分商品或服务提出复审申请的，须在“评审请求”中写明。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人在阐述“事实与理由”时，应写明有关事实所依据的证据，并应另外提供证据目录清单，写明证据的名称、来源和待证明的具体事实。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人在阐述“事实与理由”时，应写明有关事实所依据的证据，并应另外提供证据目录清单，写明证据的名称、来源和待证明的具体事实。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人为法人或其他组织的，需写明法定代表人或负责人姓名、职务。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人为法人或其他组织的，需写明法定代表人或负责人姓名、职务。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      },
+      {
+        "text": "申请人是自然人的，应当在申请书签字；申请人是法人或者其他组织的，应当在申请书加盖公章。申请人委托商标代理机构的，商标代理机构应当在申请书加盖公章。",
+        "paragraph_properties": "<ns0:pPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" />",
+        "runs": [
+          {
+            "text": "申请人是自然人的，应当在申请书签字；申请人是法人或者其他组织的，应当在申请书加盖公章。申请人委托商标代理机构的，商标代理机构应当在申请书加盖公章。",
+            "properties": "<ns0:rPr xmlns:ns0=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><ns0:rFonts ns0:ascii=\"Times New Roman\" ns0:hAnsi=\"Times New Roman\" ns0:cs=\"Times New Roman\" /><ns0:sz ns0:val=\"24\" /><ns0:sz-cs ns0:val=\"24\" /><ns0:color ns0:val=\"000000\" /></ns0:rPr>"
+          }
+        ]
+      }
+    ]
+  }
+]

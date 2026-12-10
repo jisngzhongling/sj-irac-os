@@ -1,0 +1,31 @@
+{
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Education & Research",
+    "composerIcon": "./assets/gpt-icon.png",
+    "defaultPrompt": [
+      "请先做程序路径路由，再判断应走无效、撤三、异议或并行策略。",
+      "请根据本案材料生成关键日期表、法定门槛表和 SJ-6 证据校验表。",
+      "本案证据不足时，请停止实体结论，只输出缺失证据清单和补强建议。"
+    ],
+    "developerName": "蒋钟灵",
+    "displayName": "商标蒋助手 · SJ-IRAC OS",
+    "logo": "./assets/gpt-icon.png",
+    "longDescription": "Analyze Chinese trademark disputes under the 2019 and 2026 laws. Check deadlines, transitional rules and evidence before drafting or recommending remedies.",
+    "shortDescription": "China trademark case assistant",
+    "websiteURL": "https://sparkly-croquembouche-bfe2df.netlify.app/",
+    "supportURL": "https://sparkly-croquembouche-bfe2df.netlify.app/support.html",
+    "privacyPolicyURL": "https://sparkly-croquembouche-bfe2df.netlify.app/privacy.html",
+    "termsOfServiceURL": "https://sparkly-croquembouche-bfe2df.netlify.app/terms.html"
+  },
+  "name": "gpt-4125936a289a1020c68c99abba9e2563",
+  "version": "3.0.1",
+  "description": "中国商标争议专业分析助手，适配2026年修订、2027年施行的《商标法》，提供程序路由、证据链校验、IRAC裁定式分析、风险评级及法律文书辅助。",
+  "author": {
+    "name": "蒋钟灵"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

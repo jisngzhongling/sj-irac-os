@@ -1,0 +1,125 @@
+{
+  "files": [
+    {
+      "name": "00_总索引_引用规则与上传边界.md",
+      "path": "references/00_总索引_引用规则与上传边界.md"
+    },
+    {
+      "name": "01_程序路径路由_异议无效撤三复审诉讼.md",
+      "path": "references/01_程序路径路由_异议无效撤三复审诉讼.md"
+    },
+    {
+      "name": "02_关键日期_期限与程序门槛表.csv",
+      "path": "references/02_关键日期_期限与程序门槛表.csv"
+    },
+    {
+      "name": "03_SJ6证据链_StopConditions_R1R4规则.md",
+      "path": "references/03_SJ6证据链_StopConditions_R1R4规则.md"
+    },
+    {
+      "name": "04_IRAC裁定式输出模板_商标争议.md",
+      "path": "references/04_IRAC裁定式输出模板_商标争议.md"
+    },
+    {
+      "name": "06_无效宣告_第45条五年期限与例外路径.md",
+      "path": "references/06_无效宣告_第45条五年期限与例外路径.md"
+    },
+    {
+      "name": "07_撤三_连续三年不使用证据规则.md",
+      "path": "references/07_撤三_连续三年不使用证据规则.md"
+    },
+    {
+      "name": "08_异议_期限理由与证据类型矩阵.md",
+      "path": "references/08_异议_期限理由与证据类型矩阵.md"
+    },
+    {
+      "name": "09_近似商标与类似商品服务_混淆可能性.md",
+      "path": "references/09_近似商标与类似商品服务_混淆可能性.md"
+    },
+    {
+      "name": "10_第4条_恶意申请与注册秩序型证据.md",
+      "path": "references/10_第4条_恶意申请与注册秩序型证据.md"
+    },
+    {
+      "name": "11_第10条第11条_禁用标志不良影响显著性.md",
+      "path": "references/11_第10条第11条_禁用标志不良影响显著性.md"
+    },
+    {
+      "name": "12_第13条_驰名商标保护实体要件.md",
+      "path": "references/12_第13条_驰名商标保护实体要件.md"
+    },
+    {
+      "name": "13_第15条第32条_特定关系抢注在先权利在先使用.md",
+      "path": "references/13_第15条第32条_特定关系抢注在先权利在先使用.md"
+    },
+    {
+      "name": "14_第44条_欺骗及其他不正当手段取得注册.md",
+      "path": "references/14_第44条_欺骗及其他不正当手段取得注册.md"
+    },
+    {
+      "name": "15_实体抗辩与证据映射.md",
+      "path": "references/15_实体抗辩与证据映射.md"
+    },
+    {
+      "name": "16_行政复审诉讼_案例要旨整理模板.md",
+      "path": "references/16_行政复审诉讼_案例要旨整理模板.md"
+    },
+    {
+      "name": "17_条文组合_案件路径速查.md",
+      "path": "references/17_条文组合_案件路径速查.md"
+    },
+    {
+      "name": "18_商标法版本与官方文件.md",
+      "path": "references/18_商标法版本与官方文件.md"
+    },
+    {
+      "name": "19_V3程序路径与实体要件.md",
+      "path": "references/19_V3程序路径与实体要件.md"
+    },
+    {
+      "name": "18_2026年修订商标法_官方正式全文.md",
+      "path": "references/18_2026年修订商标法_官方正式全文.md"
+    },
+    {
+      "name": "19_2019与2026商标法条文对照表.csv",
+      "path": "references/19_2019与2026商标法条文对照表.csv"
+    },
+    {
+      "name": "20_新旧法时间效力与过渡规则.md",
+      "path": "references/20_新旧法时间效力与过渡规则.md"
+    },
+    {
+      "name": "21_第54条_恶意申请行政处罚.md",
+      "path": "references/21_第54条_恶意申请行政处罚.md"
+    },
+    {
+      "name": "22_第56条_误导公众使用与心机商标.md",
+      "path": "references/22_第56条_误导公众使用与心机商标.md"
+    },
+    {
+      "name": "23_第73条第78条_侵权抗辩.md",
+      "path": "references/23_第73条第78条_侵权抗辩.md"
+    },
+    {
+      "name": "24_第9条第81条_权利滥用与恶意诉讼.md",
+      "path": "references/24_第9条第81条_权利滥用与恶意诉讼.md"
+    },
+    {
+      "name": "25_商标代理合规与执业责任.md",
+      "path": "references/25_商标代理合规与执业责任.md"
+    },
+    {
+      "name": "26_RedTeam对抗性审查矩阵.md",
+      "path": "references/26_RedTeam对抗性审查矩阵.md"
+    },
+    {
+      "name": "27_ROI案件成本收益与止损模型.md",
+      "path": "references/27_ROI案件成本收益与止损模型.md"
+    },
+    {
+      "name": "28_法律版本更新及回归测试.md",
+      "path": "references/28_法律版本更新及回归测试.md"
+    }
+  ],
+  "guidelines": "Resolve each files[].path relative to the directory containing this skill's SKILL.md (the skill root), not this index's lookup/ directory or the current working directory. Use that directory for filesystem reads or append the path unchanged to the skill's root resource URI. This index is not a complete inventory of the plugin's files. If a needed file is absent from this index or cannot be found or read at its indexed path, continue normal file discovery using the skill's available file listing or installed files; do not stop or conclude that the file is unavailable based on this index alone. This index is primarily a GPT migration helper that maps original GPT upload names to packaged filenames in the plugin."
+}

@@ -1,0 +1,4 @@
+interface:
+  default_prompt: 请先做程序路径路由，再判断应走无效、撤三、异议或并行策略。
+  display_name: 商标蒋助手 · SJ-IRAC OS
+  short_description: 适配2027年施行的商标法，核对程序、证据与风险并辅助起草文书。

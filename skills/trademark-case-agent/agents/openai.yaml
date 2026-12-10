@@ -1,0 +1,6 @@
+interface:
+  display_name: "商标案件 Agent"
+  short_description: "商标案件文字探索，人工点名后按模板生成理由书、证据目录或材料目录Word"
+  default_prompt: "使用 $trademark-case-agent 分析本案，先只输出文字；待我明确点名后再生成对应Word文书。"
+policy:
+  allow_implicit_invocation: true
