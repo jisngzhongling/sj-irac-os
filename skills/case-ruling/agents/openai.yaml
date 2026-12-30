@@ -1,0 +1,6 @@
+interface:
+  display_name: "商标局及法院裁文"
+  short_description: "裁文研读、风险分析与最小证据范围"
+  default_prompt: "使用 $case-ruling 请自动拆分本批裁文，按案型、2026年主法索引、关键词及裁判原句整理，分列原案用法与旧案参考，归纳审查思路并对照相反结论。有具体案件时评估补证缺口和替代方案。"
+policy:
+  allow_implicit_invocation: true

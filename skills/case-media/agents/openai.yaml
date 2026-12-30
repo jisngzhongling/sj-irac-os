@@ -1,0 +1,6 @@
+interface:
+  display_name: "媒体报道"
+  short_description: "按来源筛选报道并指导个案证据整理"
+  default_prompt: "使用 $case-media 请按来源筛选并总结资料，优先列政府、高校和行业协会官网原发内容，分列可直接引用的原文和待人工核验清单。涉及本案时请逐项列待证事实及证据整理建议。"
+policy:
+  allow_implicit_invocation: true

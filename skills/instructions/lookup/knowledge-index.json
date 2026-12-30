@@ -1,6 +1,22 @@
 {
   "files": [
     {
+      "name": "cnipa-712-713.md",
+      "path": "references/cnipa-712-713.md"
+    },
+    {
+      "name": "trademark-2026.md",
+      "path": "references/trademark-2026.md"
+    },
+    {
+      "name": "stops.md",
+      "path": "references/stops.md"
+    },
+    {
+      "name": "absolute-grounds.md",
+      "path": "references/absolute-grounds.md"
+    },
+    {
       "name": "00_总索引_引用规则与上传边界.md",
       "path": "references/00_总索引_引用规则与上传边界.md"
     },
@@ -119,6 +135,38 @@
     {
       "name": "28_法律版本更新及回归测试.md",
       "path": "references/28_法律版本更新及回归测试.md"
+    },
+    {
+      "name": "legal-register.md",
+      "path": "references/legal-register.md"
+    },
+    {
+      "name": "legal-sync.md",
+      "path": "references/legal-sync.md"
+    },
+    {
+      "name": "case-intake.md",
+      "path": "references/case-intake.md"
+    },
+    {
+      "name": "ruling-support.md",
+      "path": "references/ruling-support.md"
+    },
+    {
+      "name": "case-summary.md",
+      "path": "references/case-summary.md"
+    },
+    {
+      "name": "ruling-index.md",
+      "path": "references/ruling-index.md"
+    },
+    {
+      "name": "citation-review.md",
+      "path": "references/citation-review.md"
+    },
+    {
+      "name": "case-evidence.md",
+      "path": "references/case-evidence.md"
     }
   ],
   "guidelines": "Resolve each files[].path relative to the directory containing this skill's SKILL.md (the skill root), not this index's lookup/ directory or the current working directory. Use that directory for filesystem reads or append the path unchanged to the skill's root resource URI. This index is not a complete inventory of the plugin's files. If a needed file is absent from this index or cannot be found or read at its indexed path, continue normal file discovery using the skill's available file listing or installed files; do not stop or conclude that the file is unavailable based on this index alone. This index is primarily a GPT migration helper that maps original GPT upload names to packaged filenames in the plugin."

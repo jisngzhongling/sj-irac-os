@@ -1,31 +1,29 @@
 {
-"interface": {
-"capabilities": [
-"skills"
-],
-"category": "Education & Research",
-"composerIcon": "./assets/gpt-icon.png",
-"defaultPrompt": [
-"请先做程序路径路由，再判断应走无效、撤三、异议或并行策略。",
-"请根据本案材料生成关键日期表、法定门槛表和 SJ-6 证据校验表。",
-"本案证据不足时，请停止实体结论，只输出缺失证据清单和补强建议。"
-],
-"developerName": "蒋钟灵",
-"displayName": "商标蒋助手 · SJ-IRAC OS",
-"logo": "./assets/gpt-icon.png",
-"longDescription": "Analyze Chinese trademark disputes under the 2019 and 2026 laws. Check deadlines, transitional rules and evidence before drafting or recommending remedies.",
-"shortDescription": "China trademark case assistant",
-"websiteURL": "https://sparkly-croquembouche-bfe2df.netlify.app/",
-"supportURL": "https://sparkly-croquembouche-bfe2df.netlify.app/support.html",
-"privacyPolicyURL": "https://sparkly-croquembouche-bfe2df.netlify.app/privacy.html",
-"termsOfServiceURL": "https://sparkly-croquembouche-bfe2df.netlify.app/terms.html"
-},
-"name": "gpt-4125936a289a1020c68c99abba9e2563",
-"version": "3.0.1",
-"description": "中国商标争议专业分析助手，适配2026年修订、2027年施行的《商标法》，提供程序路由、证据链校验、IRAC裁定式分析、风险评级及法律文书辅助。",
-"author": {
-"name": "蒋钟灵"
-},
-"keywords": [],
-"skills": "./skills"
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Education & Research",
+    "composerIcon": "./assets/gpt-icon.jpg",
+    "defaultPrompt": [
+      "\u8bf7\u5148\u505a\u7a0b\u5e8f\u8def\u5f84\u8def\u7531\uff0c\u518d\u5224\u65ad\u5e94\u8d70\u65e0\u6548\u3001\u64a4\u4e09\u3001\u5f02\u8bae\u6216\u5e76\u884c\u7b56\u7565\u3002",
+      "\u8bf7\u6839\u636e\u672c\u6848\u6750\u6599\u751f\u6210\u5173\u952e\u65e5\u671f\u8868\u3001\u6cd5\u5b9a\u95e8\u69db\u8868\u548c SJ-6 \u8bc1\u636e\u6821\u9a8c\u8868\u3002",
+      "\u672c\u6848\u8bc1\u636e\u4e0d\u8db3\u65f6\uff0c\u8bf7\u505c\u6b62\u5b9e\u4f53\u7ed3\u8bba\uff0c\u53ea\u8f93\u51fa\u7f3a\u5931\u8bc1\u636e\u6e05\u5355\u548c\u8865\u5f3a\u5efa\u8bae\u3002"
+    ],
+    "developerName": "JIANG ZHONGLING",
+    "displayName": "\u5546\u6807\u848b\u52a9\u624b \u00b7 SJ-IRAC OS",
+    "logo": "./assets/gpt-icon.jpg",
+    "longDescription": "\u4ee52026\u5e74\u4fee\u8ba2\u300a\u5546\u6807\u6cd5\u300b\u4e3a\u4e3b\uff0c\u652f\u6301\u8de8\u671f\u9009\u6cd5\u3001\u88c1\u6587\u4e09\u7ea7\u5f52\u6863\u3001\u6765\u6e90\u5206\u7ea7\u548c\u6587\u4e66\u64b0\u5199\u3002\u653f\u5e9c\u3001\u9ad8\u6821\u3001\u884c\u4e1a\u534f\u4f1a\u5b98\u7f51\u539f\u53d1\u8d44\u6599\u4e0e\u5b98\u65b9\u88c1\u6587\u4f18\u5148\uff0c\u95e8\u6237\u548c\u81ea\u5a92\u4f53\u987b\u4eba\u5de5\u6838\u9a8c\u3002\u6309\u672c\u6848\u7acb\u573a\u4f18\u5148\u5f15\u7528\u53ef\u6bd4\u7684\u6709\u5229\u7c7b\u6848\uff0c\u5e76\u603b\u7ed3\u76f8\u53cd\u6848\u4f8b\u3002\u5c06\u88c1\u5224\u6807\u51c6\u7528\u4e8e\u98ce\u9669\u5206\u6790\uff0c\u8865\u8bc1\u53d7\u963b\u65f6\u8bc4\u4f30\u6700\u5c0f\u8bc1\u636e\u8303\u56f4\u4e0e\u66ff\u4ee3\u6750\u6599\uff0c\u6309\u4e2a\u6848\u6574\u7406\u5a92\u4f53\u8bc1\u636e\u3002",
+    "shortDescription": "\u5546\u6807\u98ce\u9669\u7814\u5224\u3001\u7c7b\u6848\u5bf9\u7167\u4e0e\u8bc1\u636e\u6574\u7406",
+    "websiteURL": "https://sparkly-croquembouche-bfe2df.netlify.app/"
+  },
+  "name": "gpt-4125936a289a1020c68c99abba9e2563",
+  "version": "3.9.1",
+  "description": "\u4ee52026\u5e74\u4fee\u8ba2\u300a\u5546\u6807\u6cd5\u300b\u4e3a\u4e3b\uff0c\u652f\u6301\u8de8\u671f\u9009\u6cd5\u3001\u88c1\u6587\u4e09\u7ea7\u5f52\u6863\u3001\u6765\u6e90\u5206\u7ea7\u548c\u6587\u4e66\u64b0\u5199\u3002\u653f\u5e9c\u3001\u9ad8\u6821\u3001\u884c\u4e1a\u534f\u4f1a\u5b98\u7f51\u539f\u53d1\u8d44\u6599\u4e0e\u5b98\u65b9\u88c1\u6587\u4f18\u5148\uff0c\u95e8\u6237\u548c\u81ea\u5a92\u4f53\u987b\u4eba\u5de5\u6838\u9a8c\u3002\u6309\u672c\u6848\u7acb\u573a\u4f18\u5148\u5f15\u7528\u53ef\u6bd4\u7684\u6709\u5229\u7c7b\u6848\uff0c\u5e76\u603b\u7ed3\u76f8\u53cd\u6848\u4f8b\u3002\u5c06\u88c1\u5224\u6807\u51c6\u7528\u4e8e\u98ce\u9669\u5206\u6790\uff0c\u8865\u8bc1\u53d7\u963b\u65f6\u8bc4\u4f30\u6700\u5c0f\u8bc1\u636e\u8303\u56f4\u4e0e\u66ff\u4ee3\u6750\u6599\uff0c\u6309\u4e2a\u6848\u6574\u7406\u5a92\u4f53\u8bc1\u636e\u3002",
+  "author": {
+    "name": "JIANG ZHONGLING"
+  },
+  "keywords": [],
+  "homepage": "https://sparkly-croquembouche-bfe2df.netlify.app/",
+  "skills": "./skills"
 }

@@ -1,0 +1,6 @@
+interface:
+  display_name: "本地参考资料"
+  short_description: "归纳内部资料、证据思路与适用边界"
+  default_prompt: "使用 $case-local 请总结本地参考资料，归纳论证方法、取证要点和适用限制。"
+policy:
+  allow_implicit_invocation: true

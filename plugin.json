@@ -1,31 +1,32 @@
 {
-  "interface": {
-    "capabilities": [
-      "skills"
-    ],
-    "category": "Education & Research",
-    "composerIcon": "./assets/gpt-icon.png",
-    "defaultPrompt": [
-      "请先做程序路径路由，再判断应走无效、撤三、异议或并行策略。",
-      "请根据本案材料生成关键日期表、法定门槛表和 SJ-6 证据校验表。",
-      "本案证据不足时，请停止实体结论，只输出缺失证据清单和补强建议。"
-    ],
-    "developerName": "蒋钟灵",
-    "displayName": "商标蒋助手 · SJ-IRAC OS",
-    "logo": "./assets/gpt-icon.png",
-    "longDescription": "Analyze Chinese trademark disputes under the 2019 and 2026 laws. Check deadlines, transitional rules and evidence before drafting or recommending remedies.",
-    "shortDescription": "China trademark case assistant",
-    "websiteURL": "https://sparkly-croquembouche-bfe2df.netlify.app/",
-    "supportURL": "https://sparkly-croquembouche-bfe2df.netlify.app/support.html",
-    "privacyPolicyURL": "https://sparkly-croquembouche-bfe2df.netlify.app/privacy.html",
-    "termsOfServiceURL": "https://sparkly-croquembouche-bfe2df.netlify.app/terms.html"
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "JIANG ZHONGLING"
+  },
+  "description": "以2026年修订《商标法》为主，支持跨期选法、裁文三级归档、来源分级和文书撰写。政府、高校、行业协会官网原发资料与官方裁文优先，门户和自媒体须人工核验。按本案立场优先引用可比的有利类案，并总结相反案例。将裁判标准用于风险分析，补证受阻时评估最小证据范围与替代材料，按个案整理媒体证据。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Education & Research",
+        "composerIcon": "./assets/gpt-icon.jpg",
+        "defaultPrompt": [
+          "请先做程序路径路由，再判断应走无效、撤三、异议或并行策略。",
+          "请根据本案材料生成关键日期表、法定门槛表和 SJ-6 证据校验表。",
+          "本案证据不足时，请停止实体结论，只输出缺失证据清单和补强建议。"
+        ],
+        "developerName": "JIANG ZHONGLING",
+        "displayName": "商标蒋助手 · SJ-IRAC OS",
+        "logo": "./assets/gpt-icon.jpg",
+        "longDescription": "以2026年修订《商标法》为主，支持跨期选法、裁文三级归档、来源分级和文书撰写。政府、高校、行业协会官网原发资料与官方裁文优先，门户和自媒体须人工核验。按本案立场优先引用可比的有利类案，并总结相反案例。将裁判标准用于风险分析，补证受阻时评估最小证据范围与替代材料，按个案整理媒体证据。",
+        "shortDescription": "商标风险研判、类案对照与证据整理",
+        "websiteURL": "https://sparkly-croquembouche-bfe2df.netlify.app/"
+      }
+    }
   },
   "name": "gpt-4125936a289a1020c68c99abba9e2563",
-  "version": "3.0.1",
-  "description": "中国商标争议专业分析助手，适配2026年修订、2027年施行的《商标法》，提供程序路由、证据链校验、IRAC裁定式分析、风险评级及法律文书辅助。",
-  "author": {
-    "name": "蒋钟灵"
-  },
-  "keywords": [],
-  "skills": "./skills"
+  "version": "3.9.1",
+  "homepage": "https://sparkly-croquembouche-bfe2df.netlify.app/"
 }
